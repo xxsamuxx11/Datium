@@ -28,4 +28,8 @@ public class usuario {
     public String getrol(){return rol;}
     public void setrol(String rol){this.rol = rol;}
 
+    public String getcontrasena() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
 }

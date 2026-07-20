@@ -1,16 +1,19 @@
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\conexion\conexionDB.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\HistorialMedicoDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\InformesDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\pacienteDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\PersonalMedicoDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\ResultadosDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\SubidaExamenDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\dao\usuarioDAO.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\Datium.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\HistorialMedico.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\Informes.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\paciente.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\PersonalMedico.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\Resultados.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\SubidaExamen.java
-C:\Users\TILIN\Desktop\Datium\Datium\src\main\java\com\mycompany\datium\modelo\usuario.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\conexion\conexionDB.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\HistorialMedicoDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\InformesDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\pacienteDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\PersonalMedicoDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\ResultadosDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\SubidaExamenDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\dao\usuarioDAO.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\Datium.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\HistorialMedico.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\Informes.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\paciente.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\PersonalMedico.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\Resultados.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\SubidaExamen.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\modelo\usuario.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\Servlet\LoginServlet.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\Servlet\PacienteServlet.java
+C:\Users\TILIN\Desktop\Datium\backend\Datium java netbeans\src\main\java\com\mycompany\datium\Servlet\ResultadosServlet.java

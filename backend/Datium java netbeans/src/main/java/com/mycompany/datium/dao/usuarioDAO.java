@@ -16,16 +16,16 @@ public class usuarioDAO {
     }
 
     public void insertar(usuario usuario) throws SQLException {
-        String sql = "INSERT INTO usuarios (usuario, contraseña, rol) VALUES (?, ?, ?)";
+        String sql = "INSERT INTO usuarios (usuario, contrasena, rol) VALUES (?, ?, ?)";
         PreparedStatement ps = conexion.prepareStatement(sql);
         ps.setString(1, usuario.getusuario());
-        ps.setString(2, usuario.getcontraseña());
+        ps.setString(2, usuario.getcontrasena());
         ps.setString(3, usuario.getrol());
         ps.executeUpdate();
     }
 
     public usuario login(String nombreUsuario, String contrasena) throws SQLException {
-        String sql = "SELECT * FROM usuarios WHERE usuario = ? AND contraseña = ?";
+        String sql = "SELECT * FROM usuarios WHERE usuario = ? AND contrasena = ?";
         PreparedStatement ps = conexion.prepareStatement(sql);
         ps.setString(1, nombreUsuario);
         ps.setString(2, contrasena);
@@ -58,10 +58,9 @@ public class usuarioDAO {
     }
 
     public void actualizarContrasena(int idUsuario, String nuevaContrasena) throws SQLException {
-        String sql = "UPDATE usuarios SET contraseña = ? WHERE id_usuario = ?";
+        String sql = "UPDATE usuarios SET contrasena = ? WHERE id_usuario = ?";
         PreparedStatement ps = conexion.prepareStatement(sql);
-        ps.setString(1, nuevaContrasena);
-        ps.setInt(2, idUsuario);
+        ps.setString(1,nuevaContrasena);
         ps.executeUpdate();
     }
 
