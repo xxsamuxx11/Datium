@@ -1,0 +1,6 @@
+READ ME
+Iniciar la base de datos
+iniciar el NetBeans y darle a run 
+iniciar el HTML "INDEX" 
+INICIAR CON EL usuario y contraseña "samuel11" "samuel11" 
+Probar los otros modulos. viendo el con el F12 si están conectados.

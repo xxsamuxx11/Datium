@@ -87,5 +87,8 @@ public void insertar(paciente paciente) throws SQLException {
         PreparedStatement ps = conexion.prepareStatement(sql);
         ps.setInt(1, idPaciente);
         ps.executeUpdate();
+        
+       
+        
     }
 }
