@@ -1,6 +1,13 @@
-READ ME
+READ ME DATIUM
+ 
+Datium es una plataforma web diseñada para la gestión de datos médicos permitiendo consultar a los pacientes resultados, informes y parte de su historial médico, mientras que el personal medico puede Registrar pacientes y gestionar información relacionada con sus exámenes.
+
+que hacer para la evidencia de react
+
 Iniciar la base de datos
 iniciar el NetBeans y darle a run 
-iniciar el HTML "INDEX" 
-INICIAR CON EL usuario y contraseña "samuel11" "samuel11" 
-Probar los otros modulos. viendo el con el F12 si están conectados.
+ingresar a la capeta de mi-proyecto-samuel 
+
+React
+en la carpeta component iniciar el login.js 
+se iniciara desde react el inicio y apartir de ahí se entrelazan entre los HTMLS originales 
