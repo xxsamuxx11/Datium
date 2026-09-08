@@ -2,12 +2,10 @@ READ ME DATIUM
  
 Datium es una plataforma web diseñada para la gestión de datos médicos permitiendo consultar a los pacientes resultados, informes y parte de su historial médico, mientras que el personal medico puede Registrar pacientes y gestionar información relacionada con sus exámenes.
 
-que hacer para la evidencia de react
-
-Iniciar la base de datos
-iniciar el NetBeans y darle a run 
-ingresar a la capeta de mi-proyecto-samuel 
-
-React
+que hacer para hacer funcionar la api 
+React 
 en la carpeta component iniciar el login.js 
-se iniciara desde react el inicio y apartir de ahí se entrelazan entre los HTMLS originales 
+se inicia poniendo en la carpeta de component dándole click derecho a el archivo login y en la opción de abrir terminal integrado.
+escribir en el terminal npm start y esperar a que se abra
+agregamos la capeta de API_datium en el área de trabajo 
+le damos click derecho a la carpeta de datium en vs code opción abrir terminal integrado y poner el código "npm run dev" para que corran todos los endpoints en sus puertos
