@@ -1,0 +1,228 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 75px; /* solo íconos */
+    background: #59e6eb;
+    transition: width 0.6s ease;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Al pasar el cursor se expande */
+.sidebar:hover {
+    width: 250px;
+}
+
+/* Lista vertical */
+.sidebar ul {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Logo arriba */
+.sidebar ul li.logo {
+    margin-bottom: 40px;
+}
+
+/* Ítems */
+.sidebar ul li {
+    list-style: none;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+.sidebar ul li a .icon {
+    min-width: 75px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.sidebar ul li a .text {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar:hover ul li a .text {
+    opacity: 1;
+}
+
+
+.sidebar ul li.middle {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+.icono_menu {
+    display: flex;
+    gap: 20px;
+    font-size: 2rem;
+    margin-left: auto;
+}
+
+.icono_menu span {
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icono_menu span:hover {
+    transform: scale(1.3);
+    color: #59e6eb;
+
+}
+
+
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* logo/h1 a la izquierda, íconos a la derecha */
+    background-color: #16C2D5;
+    padding: 8px 20px;
+    color: #fff;
+}
+
+
+.icono_menu {
+    display: flex;
+    gap: 20px;
+    font-size: 1.6rem;
+    margin-left: auto;    /* clave: empuja los íconos al borde derecho */
+}
+
+
+
+.icono_menu span {
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icono_menu span:hover {
+    transform: scale(1.2);
+    color: #ffeb3b;    
+}
+
+header .logo img {
+    height: 50px; 
+}
+
+header h1 {
+    flex: 1;              /* empuja el h1 al centro */
+    text-align: center;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+
+
+
+
+.mensaje_principal {
+    text-align: left;       
+    max-width: 600px;
+    margin: 40px 0 40px 100px; 
+    padding: 20px;
+}
+
+main {
+    background-image: url("doctor.jpg"); 
+    background-repeat: no-repeat;
+    background-position: 113% top; 
+    background-size: 620px; 
+    padding: 40px 5px
+}
+    
+
+.mensaje_principal h2 {
+    color: #16C2D5;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.mensaje_principal p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Buscador */
+.buscador {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.buscador input {
+    width: 60%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.buscador input:focus {
+    border-color: #16C2D5;
+}
+
+/* Servicios */
+.servicios {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px auto;
+    flex-wrap: wrap;
+    max-width: 1000px;
+}
+
+.servicios article {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.servicios article:hover {
+    transform: translateY(-5px);
+}
+
+.servicios img {
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.servicios h3 {
+    color: #16C2D5;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.servicios p {
+    font-size: 0.95rem;
+    color: #555;
+}
+

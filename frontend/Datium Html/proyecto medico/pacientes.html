@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registro pacientes</title>
+    <link rel="stylesheet" href="styles_pacientes.css">
+</head>
+<body>
+    <header>
+        <h1> Registrar pacientes</h1>
+         <div class="iconos">
+
+            <span>👤</span>
+            <span>🔔</span>
+            <span>✉️</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="logo"> 
+            <img src="Logo.jpg" alt="logo">
+        </section>
+
+        <section class="formulario-pacientes">
+            <form>
+
+                <h2>Informacion personal</h2>
+
+                <div class="personal-input">
+
+                    <div>
+                        <label>Nombres</label>
+                        <input type="text" id="P_nombres" placeholder="Nombres">
+                    </div>
+
+                    <div>
+                        <label>Apellidos</label>
+                        <input type="text" id="P_apellidos"placeholder="Apellidos">
+                    </div>
+
+                     <div>
+
+                        <label>Género</label>
+
+                        <select>
+                            <option>seleccione</option>
+                            <option>masculino</option>
+                            <option>femenino</option>
+                            <input type="text" id="genero" placeholder="otro.. ¿cúal?">
+                        </select>
+
+                     </div>
+
+                     <div>
+
+                        <label>Tipo de documento</label>
+
+                        <select>
+                            <option>Cedula de Ciudadanía</option>
+                            <option>Tarjeta de indentidad</option>
+                            <option>Cedula extrangera</option>
+                            <input type="text" placeholder="otro..¿cúal?">
+                        </select>
+
+                     </div>
+
+                     <div> 
+                        <label>Número de documento</label>
+                        <input type="number" id="P_numero_documento" placeholder="123456789">
+                     </div>
+
+                     <div>
+                        <label>Fecha de nacimiento</label>
+                        <input type="date" id="fecha_nacimiento" placeholder="DD/MM/AAAA"> 
+                     </div>
+
+                     <div>
+                        <label>Pais de residencia</label>
+                        <input type="text" id="pais" placeholder="Colombia">
+                     </div>
+
+                </div>
+
+                <h2> Informacion de contacto </h2>
+
+                <div class="contanto-inputs">
+
+                    <div>
+                        <label>correo electronico</label>
+                        <input type="email" id="email" placeholder="juanrd360@gmail.com">
+                    </div>
+
+                    <div>
+                        <label>Dirección</label>
+                        <input type="text" id="Dirección"placeholder="cra...#..-..">
+                    </div>
+                    
+                    <div>  
+                        <label>telefono</label>
+                        <input type="number" id="telefono" placeholder="31292390216">
+                    </div>
+
+                </div>
+
+                <div class="button">
+                    <button type="button" onclick="registrar(event)"> Registrar </button>    
+
+                </div>
+                <script src="script.js"></script>
+
+            </form>
+
+            <div class="enlaces">
+                <a href="inicio.html">
+                    Volver al menu
+                </a>
+
+                <a href="#">
+                    si tienes algun fallo comunicarse con xxsamuxxrm11@gmail.com
+                </a>
+                
+            </div>
+
+        </section>
+
+    </main>
+    
+</body>
+
+</html>

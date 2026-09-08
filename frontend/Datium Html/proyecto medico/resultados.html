@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados</title>
+    <link rel="stylesheet" href="resultados.css">
+</head>
+<body>
+    <header>Resultados de examenes</header>
+
+    <main>
+        <section>
+            <h3 class="titulo_resultados">proximos resultados</h3>
+
+            <div class="contenedor_resultados">
+            </div>
+
+            <div class="enlaces">
+                <a href="inicio.html">Volver al menu</a>
+                <a href="#">si tienes algun fallo comunicarse con xxsamuxxrm11@gmail.com</a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        fetch("http://localhost:8084/ResultadosServlet")
+        .then(response => response.json())
+        .then(data => {
+            const contenedor = document.querySelector(".contenedor_resultados");
+            contenedor.innerHTML = "";
+            data.forEach((r, i) => {
+                contenedor.innerHTML += `
+                    <article>
+                        <h4>Resultado ${i + 1}</h4>
+                        <p>Examen: ${r.tipoExamen}</p>
+                        <p>Fecha: ${r.fecha.substring(0, 10)}</p>
+                        <p>Contenido: ${r.contenido}</p>    
+                    </article>
+                `;
+            });
+        })
+        .catch(error => console.log("Error: " + error));
+    </script>
+</body>
+</html>
